@@ -1,0 +1,48 @@
+Cégtörténet: SysCore IT Üzemeltető Kft.
+Alapadatok:
+
+Cégnév: SysCore IT Üzemeltető Kft.
+
+Alapítás éve: 2017
+
+Fő tevékenység: Kis- és középvállalkozások (KKV-k) teljes körű informatikai rendszer- és alkalmazásüzemeltetése, hálózatépítés, szerverfelügyelet és távoli/helyszíni (Helpdesk) támogatás.
+
+Létszám: 55+(20 bővítés) fő (rendszergazdák, hálózati mérnökök, alkalmazás-üzemeltetők, helpdesk munkatársak, adminisztráció).
+
+1. A cég megalakulása és fejlődése
+A SysCore IT Üzemeltető Kft. 2017-ben alakult Budapesten, amikor két tapasztalt rendszerüzemeltető technikus úgy döntött, hogy létrehoz egy megbízható, gyors reagálású informatikai szolgáltató céget. Kezdetben helyi irodák munkaállomásainak karbantartásával,  és kisebb helyi hálózatok kiépítésével foglalkoztak.
+
+A 2020-as évek elején a távmunka és a digitalizáció rohamos terjedése hatalmas növekedést hozott a vállalatnak: az ügyfeleknek biztonságos VPN-kapcsolatokra, központi fájlszerverekre, automatizált mentésekre és folyamatos alkalmazástámogatásra volt szükségük. A cég csapata gyorsan bővült, és 2023–2025 között két vidéki kirendeltséget is nyitottak, hogy a nyugati és a keleti országrészben lévő ügyfeleikhez is rövid időn belül ki tudjanak szállni hiba esetén.
+
+2. A három telephely, létszám és eszközpark
+A vállalat jelenleg három telephelyen működik:
+
+Budapest – Központ és Felügyeleti Központ (HQ): 25 fő (vezetőség, pénzügy, rendszer- és hálózatmérnökök, alkalmazás-üzemeltetők, központi szerverterem és tesztlabor).
+
+Eszközök: 25 db munkaállomás (PC/laptop), 2 db központi szerver (Windows + Linux), 3 db hálózati nyomtató, teszt- és demóeszközök, belső és vendég Wi-Fi(személyes egyeztetés).
+
+Győr – Nyugati Üzemeltetési Iroda (Branch 1): 15 fő (helyszíni kiszálló technikusok, ügyféltámogatás).
+
+Eszközök: 15 db munkaállomás/szervizlaptop, 1 db nyomtató, Wi-Fi elérés.
+
+Debrecen – Keleti Üzemeltetési Iroda és Helpdesk (Branch 2): 15 fő (távoli hibaelhárítás, helpdesk ügyfélszolgálat, helyszíni technikusok).
+
+Eszközök: 15 db munkaállomás, 1 db nyomtató, Wi-Fi elérés.
+
+3. A fejlesztés célja (Miért készül a vizsgaremek?)
+Mivel a SysCore IT Üzemeltető Kft. ügyfelei számára is magas szintű hálózati biztonságot és rendelkezésre állást nyújt, a 2026-os év egyik legfontosabb célja, hogy saját, elavult belső infrastruktúrájukat egy modern, referencia-szintű hálózattá alakítsák át.
+
+A projekt során:
+
+A három telephelyet biztonságos, titkosított WAN/VPN kapcsolattal és hardveres tűzfalakkal (ASA) kötik össze.
+
+A budapesti központban L2/L3 redundanciával és VLAN-okkal (pl. Rendszergazdák, Helpdesk, Vezetőség, Szerverek, Tesztlabor, Vendég Wi-Fi) szegmentálják a hálózatot, IPv4/IPv6 címzéssel és automatizált (programozott) konfigurációval.
+
+A Windows és Linux szerverek biztosítják a központi címtárat (AD), a DHCP/DNS-t, a fájl- és nyomtatómegosztást, a munkaállomások automatizált szoftvertelepítését, valamint a napi automatizált biztonsági mentéseket.
+
+Elindítják a cég új, modern weboldalát (HTTP/HTTPS), amely bemutatja az üzemeltetési csomagokat (SLA szinteket), a 3 telephely elérhetőségeit, és tartalmaz egy online hibajegy-bejelentő (ticket) / árajánlatkérő felületet is az ügyfelek számára.
+
+
+
+
+
