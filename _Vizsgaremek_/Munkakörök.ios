@@ -4,28 +4,32 @@
 /BUDAPEST-HQ\--25 fő
 Vezetőség, Pénzügy, HR, Marketing, Rendszergazda(IT)
 
-Vezetőség-4 fő
+Vezetőség-4 fő +1 nyomtató--összesen 5cím
 Pénzügy-6 fő
 HR-4 fő
-Marketing-8 fő
-Rendszergazda(IT)-3 fő
-
+Marketing-8 fő +1 nyomtató--összesen 9 cím
+Rendszergazda(IT)(Laptopok)-3 fő
+Management(Switchek, ISA-3000)-7 cím
+VendegWifi(WRT300N)-10 fő--vendég_eszköz1-2
+DolgozóiWifi(AP)-30 fő--dolgozói_eszköz1-2
 
 /GYŐR\--15 fő
-HR, Rendszergazda(IT), Ügyfélszolgálat(Helpdesk)
+HR, Rendszergazda(IT), Ügyfélszolgálat(Helpdesk), Management
 
 HR-3 fő
 Rendszergazda(IT)-2 fő
-Ügyfélszolgálat(Helpdesk)-10 fő
+Ügyfélszolgálat(Helpdesk)-10 fő +1 nyomtató--összesen 11 cím
+Management(Switchek)-4 cím
+DolgozóiWifi(Ap)-20 fő
 
 
 /DEBRECEN\--15 fő
-HR, Rendszergazda(IT), Ügyfélszolgálat(Helpdesk)
+HR, Rendszergazda(IT), Ügyfélszolgálat(Helpdesk), Management
 
 HR-3 fő
 Rendszergazda(IT)-2 fő
-Ügyfélszolgálat(Helpdesk)-10 fő
+Ügyfélszolgálat(Helpdesk)-10 fő +1 nyomtató--összesen 11 cím
+Management(Switchek)-4 cím
+DolgozóiWifi(Ap)-20 fő
 
-
-
---------55fő(+20 skálázhatóságért)--------
+--------75fő+3 a wifi(+20 skálázhatóságért)--------Plusz 10 cím a VendegWifinek. DolgozóiWifi Plusz 30 cím-->BP-HQ, Plusz 20-20 cím Debrecen és Győr---------->mindennel egyutt
